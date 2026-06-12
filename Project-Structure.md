@@ -1,5 +1,3 @@
-# 📂 Project Structure
-
 Our application follows a modular, domain-driven folder structure. This ensures that as the application grows, the codebase remains easy to navigate, test, and maintain. We enforce a strict separation between database models, business logic (services), and HTTP routing (API).
 
 ## 🌳 Directory Tree
