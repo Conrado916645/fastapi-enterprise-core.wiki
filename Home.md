@@ -22,6 +22,7 @@ SUPER_ADMIN_PASSWORD="Sample_Password"
 DOMAIN="*" 
 ACCESS_TOKEN_EXPIRE_MINUTES=15
 REFRESH_TOKEN_EXPIRE_DAYS=7
+ENVIRONMENT="development"
 ```
 
 ### 2. Database Initialization
