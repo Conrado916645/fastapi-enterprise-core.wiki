@@ -25,4 +25,3 @@ Our application follows a modular, domain-driven folder structure. This ensures 
 ├── alembic.ini             # Alembic execution configuration
 ├── README.md               # Quickstart guide
 ├── requirements.txt        # Python dependencies (pip install -r requirements.txt)
-└── sql_app.db              # Local SQLite Databass
