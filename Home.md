@@ -14,15 +14,20 @@ Welcome to the core documentation for our backend system. This API is built with
 ### 1. Environment Setup
 Create a `.env` file in the root directory:
 ```env
-PROJECT_NAME="Your Project Name
+# .env
+PROJECT_NAME="Philippine Navy Chat App"
 SECRET_KEY="my-super-secret-key-change-this-later"
 DATABASE_URL="sqlite:///./sql_app.db"
 SUPER_ADMIN_USERNAME="super_admin"
-SUPER_ADMIN_PASSWORD="Sample_Password"
-DOMAIN="*" 
-ACCESS_TOKEN_EXPIRE_MINUTES=15
+SUPER_ADMIN_PASSWORD="NavyAdmin123!"
+DOMAIN="*" # For CORS, allows all domains. Change this to your frontend domain in production."
+ACCESS_TOKEN_EXPIRE_MINUTES=15 
 REFRESH_TOKEN_EXPIRE_DAYS=7
-ENVIRONMENT="development"
+EMAIL_ENCRYPTION_KEY=y-super-secret-key-change-this-later #change this to a secure random key in production. Use `openssl rand -base64 32` to generate a new key.
+FRONTEND_URL=http://localhost:5173
+ENVIRONMENT="development" # Change to "production" in production
+
+
 ```
 
 ### 2. Database Initialization
